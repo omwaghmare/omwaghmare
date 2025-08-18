@@ -1,0 +1,9 @@
+{
+	"name": "omiiiadf",
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "3cc8e38e-0c32-47a3-be78-2c5dd913b04e",
+		"tenantId": "5f8fec42-f271-48a7-8021-4f2ad5208f14"
+	}
+}
